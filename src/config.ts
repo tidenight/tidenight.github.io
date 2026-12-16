@@ -23,7 +23,12 @@ export const siteConfig: SiteConfig = {
 };
 
 export const navBarConfig: NavBarConfig = {
-	links: [LinkPreset.Home, LinkPreset.Archive, LinkPreset.About],
+	links: [
+		LinkPreset.Home,
+		LinkPreset.Archive,
+		LinkPreset.About,
+		{ name: "作品", url: "https://tidenighty.com/#artifacts", external: true },
+	],
 };
 
 export const profileConfig: ProfileConfig = {
